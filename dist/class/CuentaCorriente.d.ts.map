@@ -1,0 +1,1 @@
+{"version":3,"file":"CuentaCorriente.d.ts","sourceRoot":"","sources":["../../src/class/CuentaCorriente.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,WAAW,EAAE,MAAM,kBAAkB,CAAC;AAC/C,qBAAa,eAAgB,SAAQ,WAAW;IAMjC,eAAe,EAAE,MAAM;IAJlC,YACI,YAAY,EAAE,MAAM,EACpB,OAAO,EAAE,MAAM,EACf,KAAK,EAAE,MAAM,EACN,eAAe,EAAE,MAAM,EAGjC;IAED,OAAO,CAAC,KAAK,EAAE,MAAM,GAAG,IAAI,CAO3B;CACJ"}

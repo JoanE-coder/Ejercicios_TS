@@ -1,0 +1,1 @@
+{"version":3,"file":"Banco.d.ts","sourceRoot":"","sources":["../../src/class/Banco.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,WAAW,EAAE,MAAM,kBAAkB,CAAC;AAC/C,qBAAa,KAAK;IACd,OAAO,EAAE,WAAW,EAAE,CAAM;IAC5B,aAAa,CAAC,OAAO,EAAE,WAAW,GAAG,IAAI,CAExC;IACD,aAAa,IAAI,IAAI,CAEpB;CAEJ"}
